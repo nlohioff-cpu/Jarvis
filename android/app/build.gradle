@@ -5,7 +5,7 @@ plugins {
 }
 android {
     namespace = "com.chef.jarvis"
-    compileSdk = 34
+    compileSdk = 35
     ndkVersion = flutter.ndkVersion
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
@@ -17,7 +17,7 @@ android {
     defaultConfig {
         applicationId = "com.chef.jarvis"
         minSdk = 21
-        targetSdk = 34
+        targetSdk = 35
         versionCode = flutter.versionCode
         versionName = flutter.versionName
     }
